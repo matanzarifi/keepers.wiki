@@ -6,6 +6,7 @@
 - 16/11 - Technical meeting with IBM's engineer regarding IBM's NLP solution - Watson    
 - 27/11 - Meeting with Hanan. Decided on further research of exisitng NLP solutions.
 
+</br>
 #### December 2016
 ***
 
