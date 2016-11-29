@@ -4,6 +4,7 @@
 ***
 - 6/11 - Introduction Meeting with Keepers CEO - Hanan Lipskin
 - 16/11 - Technical meeting with IBM's engineer regarding IBM's NLP solution - Watson    
+- 27/11 - Meeting with Hanan. Decided on further research of exisitng NLP solutions.
 
 #### December 2016
 ***
