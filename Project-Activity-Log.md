@@ -2,13 +2,19 @@
 
 #### November 2016
 ***
-- 6/11 - Introduction Meeting with Keepers CEO - Hanan Lipskin
-- 16/11 - Technical meeting with IBM's engineer regarding IBM's NLP solution - Watson    
-- 27/11 - Meeting with Hanan. Decided on further research of exisitng NLP solutions.
+- 6/11 - Introduction Meeting with Keepers CEO - Hanan Lipskin.
+- 16/11 - Technical meeting with IBM's engineer regarding IBM's NLP solution - Watson.
+- 27/11 - Meeting with Hanan. Decided on further research of existing NLP solutions.
 
 <br>
 #### December 2016
 ***
+- 4/12 - Research phase is finished. Decided on IBM's solution.
+         Starting infrastructure and server-side development. 
+- 11/12 - Technical meeting with Keepers developers regarding architecture of the system.
+          Starting application API and DB API development.
+- 20/12 - Integration meeting with Keepers developers. Integration of application API and DB API is successful.
+          Starting NLP service development.
 
 <br>
 #### January 2017 
