@@ -13,7 +13,7 @@
          Starting infrastructure and server-side development.
          <br>Research document: [Here](https://drive.google.com/open?id=0BzlHEHnAJOmRM0NRTHdfaGN1R2M)
 - 11/12 - Technical meeting with Keepers developers regarding architecture of the system.
-          Starting application API and DB API development.
+          <br>Starting application API and DB API development.
 - 20/12 - Integration meeting with Keepers developers. Integration of application API and DB API is successful.
           Starting NLP service development.
 
