@@ -19,6 +19,7 @@
 <br>
 #### January 2017 
 ***
+- 1/1 - Consultancy meeting at IBM HQ, regarding the relevant services for Keepers NLP needs.
 
 <br>
 #### February 2017 
