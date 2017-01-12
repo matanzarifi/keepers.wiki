@@ -10,7 +10,7 @@
 #### December 2016
 ***
 - 4/12 - Research phase is finished. Decided on IBM's solution.
-         Starting infrastructure and server-side development. 
+         Starting infrastructure and server-side development.
          Research document: [Here](https://drive.google.com/open?id=0BzlHEHnAJOmRM0NRTHdfaGN1R2M)
 - 11/12 - Technical meeting with Keepers developers regarding architecture of the system.
           Starting application API and DB API development.
