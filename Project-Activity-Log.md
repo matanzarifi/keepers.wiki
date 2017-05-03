@@ -16,31 +16,24 @@
 - 20/12 - Integration meeting with Keepers developers. Integration of application API and DB API is successful.
           Starting NLP service development.
 
-<br>
 #### January 2017 
 ***
 - 1/1 - Consultancy meeting at IBM HQ, regarding the relevant services for Keepers NLP needs.
 
-<br>
 #### February 2017 
 ***
 
-<br>
 #### March 2017 
 ***
 
-<br>
 #### April 2017 
 ***
 
-<br>
 #### May 2017
 ***
 
-<br>
 #### June 2017
 ***
 
-<br>
 #### July 2017
 ***
