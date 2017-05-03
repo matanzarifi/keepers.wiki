@@ -6,7 +6,6 @@
 - 16/11 - Technical meeting with IBM's engineer regarding IBM's NLP solution - Watson.
 - 27/11 - Meeting with Hanan. Decided on further research of existing NLP solutions.
 
-<br>
 #### December 2016
 ***
 - 4/12 - Research phase is finished. Decided on IBM's solution.
