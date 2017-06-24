@@ -37,9 +37,16 @@ A change in the concept is decided on. NLP will be done by an enhanced dictionar
 
 **Completed:**
 1. Application models and services
+2. Prototype stage
 
 #### March 2017 
 ***
+**Completed Tasks:**
+1. Design of dictionary system
+2. Design of DB scheme
+3. Implementation of dictionary system
+4. Implementaion of DB scheme
+5. Support for multi-language users
 
 #### April 2017 
 ***
