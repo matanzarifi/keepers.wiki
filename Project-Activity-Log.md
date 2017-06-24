@@ -23,12 +23,20 @@
 1. Complete application models and services
 2. Build infrastructure for IBM service
 
-**Status:**
+**Completed:**
 1. Application web-service API
 2. Application to DB API
 
 #### February 2017 
 ***
+- 20/2 - Keepers team decides to abandon IBM's solution as it did not give good results for Hebrew analysis.
+A change in the concept is decided on. NLP will be done by an enhanced dictionary system.
+<br>**Tasks:**
+1. Design dictionary system
+2. Design a DB scheme to support system.
+
+**Completed:**
+1. Application models and services
 
 #### March 2017 
 ***
