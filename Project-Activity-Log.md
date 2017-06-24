@@ -19,6 +19,13 @@
 #### January 2017 
 ***
 - 1/1 - Consultancy meeting at IBM HQ, regarding the relevant services for Keepers NLP needs.
+**Tasks:**
+1. Complete application models and services
+2. Build infrastructure for IBM service
+
+**Status:**
+1. Application web-service API
+2. Application to DB API
 
 #### February 2017 
 ***
