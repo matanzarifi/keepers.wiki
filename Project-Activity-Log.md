@@ -48,11 +48,34 @@ A change in the concept is decided on. NLP will be done by an enhanced dictionar
 4. Implementaion of DB scheme
 5. Support for multi-language users
 
+**Remaining Tasks:**
+1. ETL for multi-language dictionaries
+2. Complete DB API
+3. QA
+
 #### April 2017 
 ***
+**Completed Tasks:**
+1. ETL for multi-language dictionaries
+2. Implementation of DB API
+
+**Remaining Tasks:**
+1. Performance QA
+2. NLP QA
 
 #### May 2017
 ***
+- 8/5 - Full Implementaion meeting with Keepers team
+1. NLP service is up & running on a dedicated server with multiple instances
+2. Results of NLP service are in correlation with dictionaries logic
+3. Performance is sufficient. First load is slow, rest of calls are quick.
+
+**Completed Tasks:**
+1. Performance QA
+2. Partial NLP QA
+
+**Remaining Tasks:**
+1. Write documentation for the system
 
 #### June 2017
 ***
