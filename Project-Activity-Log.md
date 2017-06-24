@@ -71,7 +71,7 @@ A change in the concept is decided on. NLP will be done by an enhanced dictionar
 
 #### May 2017
 
-- 8/5 - Full Implementaion meeting with Keepers team
+- 8/5 - Full Integration meeting with Keepers team
 1. NLP service is up & running on a dedicated server with multiple instances
 2. Results of NLP service are in correlation with dictionaries logic
 3. Performance is sufficient. First load is slow, rest of calls are quick.
@@ -85,7 +85,10 @@ A change in the concept is decided on. NLP will be done by an enhanced dictionar
 ***
 
 #### June 2017
+**Completed Tasks:**
+1. System documentaion.
+2. System tuning and final changes.
+3. Project Final Report.
+4. Project Delivery.
 ***
 
-#### July 2017
-***
